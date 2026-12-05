@@ -1,0 +1,1 @@
+symmetry --frames golden/inputs/edge_cut.csv --layout golden/inputs/layout.csv

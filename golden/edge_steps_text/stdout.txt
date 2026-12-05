@@ -1,0 +1,8 @@
+L  step 1  start 530 ms  end 1070 ms  CT 550.0 ms  peak 148.8 N  ok
+L  step 2  start 1530 ms  end 2070 ms  CT 550.0 ms  peak 148.8 N  ok
+L  step 3  start 2530 ms  end 3070 ms  CT 550.0 ms  peak 148.8 N  ok
+L  step 4  start 3530 ms  end 4070 ms  CT 550.0 ms  peak 148.8 N  ok
+R  step 1  start 1030 ms  end 1570 ms  CT 550.0 ms  peak 149.7 N  ok
+R  step 2  start 2030 ms  end 2570 ms  CT 550.0 ms  peak 149.7 N  ok
+R  step 3  start 3030 ms  end 3570 ms  CT 550.0 ms  peak 149.7 N  ok
+R  step -  start 4030 ms  end 4100 ms  CT 80.0 ms  peak 58.0 N  clipped

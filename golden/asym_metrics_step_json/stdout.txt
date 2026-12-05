@@ -1,0 +1,82 @@
+[
+  {
+    "side": "L",
+    "step": 1,
+    "by": "step",
+    "group": "all",
+    "pp_kpa": 520.0,
+    "pti_kpas": 99.22191000000001,
+    "pti_fa_kpas": 45.25203783333334,
+    "area_cm2": 12.0
+  },
+  {
+    "side": "L",
+    "step": 2,
+    "by": "step",
+    "group": "all",
+    "pp_kpa": 520.0,
+    "pti_kpas": 99.22191000000001,
+    "pti_fa_kpas": 45.25203783333334,
+    "area_cm2": 12.0
+  },
+  {
+    "side": "L",
+    "step": 3,
+    "by": "step",
+    "group": "all",
+    "pp_kpa": 520.0,
+    "pti_kpas": 99.22191000000001,
+    "pti_fa_kpas": 45.25203783333334,
+    "area_cm2": 12.0
+  },
+  {
+    "side": "L",
+    "step": 4,
+    "by": "step",
+    "group": "all",
+    "pp_kpa": 520.0,
+    "pti_kpas": 99.22191000000001,
+    "pti_fa_kpas": 45.25203783333334,
+    "area_cm2": 12.0
+  },
+  {
+    "side": "R",
+    "step": 1,
+    "by": "step",
+    "group": "all",
+    "pp_kpa": 400.0,
+    "pti_kpas": 76.32454800000001,
+    "pti_fa_kpas": 43.34392433333334,
+    "area_cm2": 12.0
+  },
+  {
+    "side": "R",
+    "step": 2,
+    "by": "step",
+    "group": "all",
+    "pp_kpa": 400.0,
+    "pti_kpas": 76.32454800000001,
+    "pti_fa_kpas": 43.34392433333334,
+    "area_cm2": 12.0
+  },
+  {
+    "side": "R",
+    "step": 3,
+    "by": "step",
+    "group": "all",
+    "pp_kpa": 400.0,
+    "pti_kpas": 76.32454800000001,
+    "pti_fa_kpas": 43.34392433333334,
+    "area_cm2": 12.0
+  },
+  {
+    "side": "R",
+    "step": 4,
+    "by": "step",
+    "group": "all",
+    "pp_kpa": 400.0,
+    "pti_kpas": 76.32454800000001,
+    "pti_fa_kpas": 43.34392433333334,
+    "area_cm2": 12.0
+  }
+]

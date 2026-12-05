@@ -1,0 +1,317 @@
+[
+  {
+    "kind": "pair",
+    "region": "heel",
+    "pair": 1,
+    "x_left": 350.0,
+    "x_right": 350.0,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "heel",
+    "pair": 2,
+    "x_left": 350.0,
+    "x_right": 350.0,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "heel",
+    "pair": 3,
+    "x_left": 350.0,
+    "x_right": 350.0,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "heel",
+    "pair": 4,
+    "x_left": 350.0,
+    "x_right": 350.0,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "mean",
+    "region": "heel",
+    "pair": "",
+    "x_left": null,
+    "x_right": null,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "midfoot",
+    "pair": 1,
+    "x_left": 150.0,
+    "x_right": 150.0,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "midfoot",
+    "pair": 2,
+    "x_left": 150.0,
+    "x_right": 150.0,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "midfoot",
+    "pair": 3,
+    "x_left": 150.0,
+    "x_right": 150.0,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "midfoot",
+    "pair": 4,
+    "x_left": 150.0,
+    "x_right": 150.0,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "mean",
+    "region": "midfoot",
+    "pair": "",
+    "x_left": null,
+    "x_right": null,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "met1",
+    "pair": 1,
+    "x_left": 520.0,
+    "x_right": 400.0,
+    "si_pct": -26.08695652173913,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "met1",
+    "pair": 2,
+    "x_left": 520.0,
+    "x_right": 400.0,
+    "si_pct": -26.08695652173913,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "met1",
+    "pair": 3,
+    "x_left": 520.0,
+    "x_right": 400.0,
+    "si_pct": -26.08695652173913,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "met1",
+    "pair": 4,
+    "x_left": 520.0,
+    "x_right": 400.0,
+    "si_pct": -26.08695652173913,
+    "flag": ""
+  },
+  {
+    "kind": "mean",
+    "region": "met1",
+    "pair": "",
+    "x_left": null,
+    "x_right": null,
+    "si_pct": -26.08695652173913,
+    "flag": "ASY001"
+  },
+  {
+    "kind": "pair",
+    "region": "met2_3",
+    "pair": 1,
+    "x_left": 250.0,
+    "x_right": 250.0,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "met2_3",
+    "pair": 2,
+    "x_left": 250.0,
+    "x_right": 250.0,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "met2_3",
+    "pair": 3,
+    "x_left": 250.0,
+    "x_right": 250.0,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "met2_3",
+    "pair": 4,
+    "x_left": 250.0,
+    "x_right": 250.0,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "mean",
+    "region": "met2_3",
+    "pair": "",
+    "x_left": null,
+    "x_right": null,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "met4_5",
+    "pair": 1,
+    "x_left": 200.0,
+    "x_right": 200.0,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "met4_5",
+    "pair": 2,
+    "x_left": 200.0,
+    "x_right": 200.0,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "met4_5",
+    "pair": 3,
+    "x_left": 200.0,
+    "x_right": 200.0,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "met4_5",
+    "pair": 4,
+    "x_left": 200.0,
+    "x_right": 200.0,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "mean",
+    "region": "met4_5",
+    "pair": "",
+    "x_left": null,
+    "x_right": null,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "hallux",
+    "pair": 1,
+    "x_left": 299.408,
+    "x_right": 299.408,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "hallux",
+    "pair": 2,
+    "x_left": 299.408,
+    "x_right": 299.408,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "hallux",
+    "pair": 3,
+    "x_left": 299.408,
+    "x_right": 299.408,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "hallux",
+    "pair": 4,
+    "x_left": 299.408,
+    "x_right": 299.408,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "mean",
+    "region": "hallux",
+    "pair": "",
+    "x_left": null,
+    "x_right": null,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "toes2_5",
+    "pair": 1,
+    "x_left": 199.6053,
+    "x_right": 199.6053,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "toes2_5",
+    "pair": 2,
+    "x_left": 199.6053,
+    "x_right": 199.6053,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "toes2_5",
+    "pair": 3,
+    "x_left": 199.6053,
+    "x_right": 199.6053,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "pair",
+    "region": "toes2_5",
+    "pair": 4,
+    "x_left": 199.6053,
+    "x_right": 199.6053,
+    "si_pct": 0.0,
+    "flag": ""
+  },
+  {
+    "kind": "mean",
+    "region": "toes2_5",
+    "pair": "",
+    "x_left": null,
+    "x_right": null,
+    "si_pct": 0.0,
+    "flag": ""
+  }
+]

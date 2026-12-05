@@ -1,0 +1,45 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      # GitHub-hosted runners ship with rustup; make sure stable is current.
+      - name: Set up Rust
+        run: rustup update stable && rustup default stable
+      - name: Build
+        run: cargo build --verbose
+      - name: Test
+        run: cargo test --verbose
+      - name: Run demo
+        run: cargo run --quiet -- demo
+      # Linux only: write sample outputs (synthetic data) and upload them as the "samples" artifact.
+      - name: Write sample outputs
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          mkdir -p ci-out
+          cargo run --quiet -- demo > ci-out/demo-output.txt
+          cargo run --quiet -- symmetry --frames samples/walk_asym.csv --layout samples/layout.csv --format json | tee ci-out/symmetry.json
+          # The defect samples have error findings on purpose, so exit code 1 is expected.
+          set +e
+          cargo run --quiet -- check --frames samples/defects/frames.csv --layout samples/defects/layout.csv --format json > ci-out/check-defects.json
+          code=$?
+          set -e
+          cat ci-out/check-defects.json
+          test "$code" -eq 1
+      - name: Upload sample outputs
+        if: runner.os == 'Linux'
+        uses: actions/upload-artifact@v4
+        with:
+          name: samples
+          path: ci-out/

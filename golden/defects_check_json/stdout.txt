@@ -1,0 +1,47 @@
+[
+  {
+    "id": "LAY001",
+    "severity": "error",
+    "message": "duplicate sensor ID L01"
+  },
+  {
+    "id": "LOG001",
+    "severity": "error",
+    "message": "row 373: t_ms 3700 does not increase after 3700"
+  },
+  {
+    "id": "LOG002",
+    "severity": "error",
+    "message": "row 384: interval 30 ms, expected 10 ms"
+  },
+  {
+    "id": "LOG003",
+    "severity": "error",
+    "message": "row 72: sensor L12 has negative pressure -5.0"
+  },
+  {
+    "id": "LOG004",
+    "severity": "warning",
+    "message": "row 77: sensor R05 pressure 1500.0 kPa above 1200 (kept)"
+  },
+  {
+    "id": "LOG005",
+    "severity": "error",
+    "message": "frame column R99 has no layout sensor"
+  },
+  {
+    "id": "STP001",
+    "severity": "info",
+    "message": "side L, 0-420 ms: step touches the file edge, left out"
+  },
+  {
+    "id": "STP002",
+    "severity": "warning",
+    "message": "side L, 1200-1310 ms: contact time 120.0 ms is below 200 ms, left out"
+  },
+  {
+    "id": "STP004",
+    "severity": "warning",
+    "message": "1 extra R step(s) dropped (L 2, R 3)"
+  }
+]

@@ -1,0 +1,1 @@
+check --frames golden/inputs/walk_even.csv --layout golden/inputs/layout.csv

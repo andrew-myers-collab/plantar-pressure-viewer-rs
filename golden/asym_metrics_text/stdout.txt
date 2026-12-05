@@ -1,0 +1,65 @@
+L  step 1  region heel      PP  350.0 kPa  PTI  65.7 kPa*s  PTI_fa  62.9 kPa*s  area  2.00 cm2
+L  step 1  region midfoot   PP  150.0 kPa  PTI  28.6 kPa*s  PTI_fa  25.8 kPa*s  area  2.00 cm2
+L  step 1  region met1      PP  520.0 kPa  PTI  99.2 kPa*s  PTI_fa  99.2 kPa*s  area  1.00 cm2
+L  step 1  region met2_3    PP  250.0 kPa  PTI  47.7 kPa*s  PTI_fa  45.8 kPa*s  area  2.00 cm2
+L  step 1  region met4_5    PP  200.0 kPa  PTI  38.2 kPa*s  PTI_fa  36.3 kPa*s  area  2.00 cm2
+L  step 1  region hallux    PP  299.4 kPa  PTI  46.6 kPa*s  PTI_fa  46.6 kPa*s  area  1.00 cm2
+L  step 1  region toes2_5   PP  199.6 kPa  PTI  31.0 kPa*s  PTI_fa  27.9 kPa*s  area  2.00 cm2
+L  step 2  region heel      PP  350.0 kPa  PTI  65.7 kPa*s  PTI_fa  62.9 kPa*s  area  2.00 cm2
+L  step 2  region midfoot   PP  150.0 kPa  PTI  28.6 kPa*s  PTI_fa  25.8 kPa*s  area  2.00 cm2
+L  step 2  region met1      PP  520.0 kPa  PTI  99.2 kPa*s  PTI_fa  99.2 kPa*s  area  1.00 cm2
+L  step 2  region met2_3    PP  250.0 kPa  PTI  47.7 kPa*s  PTI_fa  45.8 kPa*s  area  2.00 cm2
+L  step 2  region met4_5    PP  200.0 kPa  PTI  38.2 kPa*s  PTI_fa  36.3 kPa*s  area  2.00 cm2
+L  step 2  region hallux    PP  299.4 kPa  PTI  46.6 kPa*s  PTI_fa  46.6 kPa*s  area  1.00 cm2
+L  step 2  region toes2_5   PP  199.6 kPa  PTI  31.0 kPa*s  PTI_fa  27.9 kPa*s  area  2.00 cm2
+L  step 3  region heel      PP  350.0 kPa  PTI  65.7 kPa*s  PTI_fa  62.9 kPa*s  area  2.00 cm2
+L  step 3  region midfoot   PP  150.0 kPa  PTI  28.6 kPa*s  PTI_fa  25.8 kPa*s  area  2.00 cm2
+L  step 3  region met1      PP  520.0 kPa  PTI  99.2 kPa*s  PTI_fa  99.2 kPa*s  area  1.00 cm2
+L  step 3  region met2_3    PP  250.0 kPa  PTI  47.7 kPa*s  PTI_fa  45.8 kPa*s  area  2.00 cm2
+L  step 3  region met4_5    PP  200.0 kPa  PTI  38.2 kPa*s  PTI_fa  36.3 kPa*s  area  2.00 cm2
+L  step 3  region hallux    PP  299.4 kPa  PTI  46.6 kPa*s  PTI_fa  46.6 kPa*s  area  1.00 cm2
+L  step 3  region toes2_5   PP  199.6 kPa  PTI  31.0 kPa*s  PTI_fa  27.9 kPa*s  area  2.00 cm2
+L  step 4  region heel      PP  350.0 kPa  PTI  65.7 kPa*s  PTI_fa  62.9 kPa*s  area  2.00 cm2
+L  step 4  region midfoot   PP  150.0 kPa  PTI  28.6 kPa*s  PTI_fa  25.8 kPa*s  area  2.00 cm2
+L  step 4  region met1      PP  520.0 kPa  PTI  99.2 kPa*s  PTI_fa  99.2 kPa*s  area  1.00 cm2
+L  step 4  region met2_3    PP  250.0 kPa  PTI  47.7 kPa*s  PTI_fa  45.8 kPa*s  area  2.00 cm2
+L  step 4  region met4_5    PP  200.0 kPa  PTI  38.2 kPa*s  PTI_fa  36.3 kPa*s  area  2.00 cm2
+L  step 4  region hallux    PP  299.4 kPa  PTI  46.6 kPa*s  PTI_fa  46.6 kPa*s  area  1.00 cm2
+L  step 4  region toes2_5   PP  199.6 kPa  PTI  31.0 kPa*s  PTI_fa  27.9 kPa*s  area  2.00 cm2
+R  step 1  region heel      PP  350.0 kPa  PTI  65.7 kPa*s  PTI_fa  62.9 kPa*s  area  2.00 cm2
+R  step 1  region midfoot   PP  150.0 kPa  PTI  28.6 kPa*s  PTI_fa  25.8 kPa*s  area  2.00 cm2
+R  step 1  region met1      PP  400.0 kPa  PTI  76.3 kPa*s  PTI_fa  76.3 kPa*s  area  1.00 cm2
+R  step 1  region met2_3    PP  250.0 kPa  PTI  47.7 kPa*s  PTI_fa  45.8 kPa*s  area  2.00 cm2
+R  step 1  region met4_5    PP  200.0 kPa  PTI  38.2 kPa*s  PTI_fa  36.3 kPa*s  area  2.00 cm2
+R  step 1  region hallux    PP  299.4 kPa  PTI  46.6 kPa*s  PTI_fa  46.6 kPa*s  area  1.00 cm2
+R  step 1  region toes2_5   PP  199.6 kPa  PTI  31.0 kPa*s  PTI_fa  27.9 kPa*s  area  2.00 cm2
+R  step 2  region heel      PP  350.0 kPa  PTI  65.7 kPa*s  PTI_fa  62.9 kPa*s  area  2.00 cm2
+R  step 2  region midfoot   PP  150.0 kPa  PTI  28.6 kPa*s  PTI_fa  25.8 kPa*s  area  2.00 cm2
+R  step 2  region met1      PP  400.0 kPa  PTI  76.3 kPa*s  PTI_fa  76.3 kPa*s  area  1.00 cm2
+R  step 2  region met2_3    PP  250.0 kPa  PTI  47.7 kPa*s  PTI_fa  45.8 kPa*s  area  2.00 cm2
+R  step 2  region met4_5    PP  200.0 kPa  PTI  38.2 kPa*s  PTI_fa  36.3 kPa*s  area  2.00 cm2
+R  step 2  region hallux    PP  299.4 kPa  PTI  46.6 kPa*s  PTI_fa  46.6 kPa*s  area  1.00 cm2
+R  step 2  region toes2_5   PP  199.6 kPa  PTI  31.0 kPa*s  PTI_fa  27.9 kPa*s  area  2.00 cm2
+R  step 3  region heel      PP  350.0 kPa  PTI  65.7 kPa*s  PTI_fa  62.9 kPa*s  area  2.00 cm2
+R  step 3  region midfoot   PP  150.0 kPa  PTI  28.6 kPa*s  PTI_fa  25.8 kPa*s  area  2.00 cm2
+R  step 3  region met1      PP  400.0 kPa  PTI  76.3 kPa*s  PTI_fa  76.3 kPa*s  area  1.00 cm2
+R  step 3  region met2_3    PP  250.0 kPa  PTI  47.7 kPa*s  PTI_fa  45.8 kPa*s  area  2.00 cm2
+R  step 3  region met4_5    PP  200.0 kPa  PTI  38.2 kPa*s  PTI_fa  36.3 kPa*s  area  2.00 cm2
+R  step 3  region hallux    PP  299.4 kPa  PTI  46.6 kPa*s  PTI_fa  46.6 kPa*s  area  1.00 cm2
+R  step 3  region toes2_5   PP  199.6 kPa  PTI  31.0 kPa*s  PTI_fa  27.9 kPa*s  area  2.00 cm2
+R  step 4  region heel      PP  350.0 kPa  PTI  65.7 kPa*s  PTI_fa  62.9 kPa*s  area  2.00 cm2
+R  step 4  region midfoot   PP  150.0 kPa  PTI  28.6 kPa*s  PTI_fa  25.8 kPa*s  area  2.00 cm2
+R  step 4  region met1      PP  400.0 kPa  PTI  76.3 kPa*s  PTI_fa  76.3 kPa*s  area  1.00 cm2
+R  step 4  region met2_3    PP  250.0 kPa  PTI  47.7 kPa*s  PTI_fa  45.8 kPa*s  area  2.00 cm2
+R  step 4  region met4_5    PP  200.0 kPa  PTI  38.2 kPa*s  PTI_fa  36.3 kPa*s  area  2.00 cm2
+R  step 4  region hallux    PP  299.4 kPa  PTI  46.6 kPa*s  PTI_fa  46.6 kPa*s  area  1.00 cm2
+R  step 4  region toes2_5   PP  199.6 kPa  PTI  31.0 kPa*s  PTI_fa  27.9 kPa*s  area  2.00 cm2
+
+Mean SI, metric pp
+heel  mean SI +0.0%
+midfoot  mean SI +0.0%
+met1  mean SI -26.1%  ASY001
+met2_3  mean SI +0.0%
+met4_5  mean SI +0.0%
+hallux  mean SI +0.0%
+toes2_5  mean SI +0.0%

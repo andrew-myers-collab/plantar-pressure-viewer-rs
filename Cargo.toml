@@ -1,0 +1,17 @@
+[package]
+name = "plantar-pressure-viewer-rs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Step metrics and left/right symmetry from synthetic in-shoe pressure logs. Not a medical device."
+publish = false
+
+[lib]
+name = "plantar_pressure_viewer"
+path = "src/lib.rs"
+
+[[bin]]
+name = "plantar-pressure-viewer"
+path = "src/main.rs"
+
+[dependencies]

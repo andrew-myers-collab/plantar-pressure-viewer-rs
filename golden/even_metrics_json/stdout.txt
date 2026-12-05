@@ -1,0 +1,562 @@
+[
+  {
+    "side": "L",
+    "step": 1,
+    "by": "region",
+    "group": "heel",
+    "pp_kpa": 350.0,
+    "pti_kpas": 65.690437,
+    "pti_fa_kpas": 62.8751305,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 1,
+    "by": "region",
+    "group": "midfoot",
+    "pp_kpa": 150.0,
+    "pti_kpas": 28.621704,
+    "pti_fa_kpas": 25.759533,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 1,
+    "by": "region",
+    "group": "met1",
+    "pp_kpa": 390.0,
+    "pti_kpas": 74.41643,
+    "pti_fa_kpas": 74.41643,
+    "area_cm2": 1.0
+  },
+  {
+    "side": "L",
+    "step": 1,
+    "by": "region",
+    "group": "met2_3",
+    "pp_kpa": 250.0,
+    "pti_kpas": 47.702842000000004,
+    "pti_fa_kpas": 45.79472600000001,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 1,
+    "by": "region",
+    "group": "met4_5",
+    "pp_kpa": 200.0,
+    "pti_kpas": 38.162274000000004,
+    "pti_fa_kpas": 36.254160999999996,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 1,
+    "by": "region",
+    "group": "hallux",
+    "pp_kpa": 299.408,
+    "pti_kpas": 46.561568,
+    "pti_fa_kpas": 46.561567999999994,
+    "area_cm2": 1.0
+  },
+  {
+    "side": "L",
+    "step": 1,
+    "by": "region",
+    "group": "toes2_5",
+    "pp_kpa": 199.6053,
+    "pti_kpas": 31.041042000000004,
+    "pti_fa_kpas": 27.9369375,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 2,
+    "by": "region",
+    "group": "heel",
+    "pp_kpa": 350.0,
+    "pti_kpas": 65.690437,
+    "pti_fa_kpas": 62.8751305,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 2,
+    "by": "region",
+    "group": "midfoot",
+    "pp_kpa": 150.0,
+    "pti_kpas": 28.621704,
+    "pti_fa_kpas": 25.759533,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 2,
+    "by": "region",
+    "group": "met1",
+    "pp_kpa": 390.0,
+    "pti_kpas": 74.41643,
+    "pti_fa_kpas": 74.41643,
+    "area_cm2": 1.0
+  },
+  {
+    "side": "L",
+    "step": 2,
+    "by": "region",
+    "group": "met2_3",
+    "pp_kpa": 250.0,
+    "pti_kpas": 47.702842000000004,
+    "pti_fa_kpas": 45.79472600000001,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 2,
+    "by": "region",
+    "group": "met4_5",
+    "pp_kpa": 200.0,
+    "pti_kpas": 38.162274000000004,
+    "pti_fa_kpas": 36.254160999999996,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 2,
+    "by": "region",
+    "group": "hallux",
+    "pp_kpa": 299.408,
+    "pti_kpas": 46.561568,
+    "pti_fa_kpas": 46.561567999999994,
+    "area_cm2": 1.0
+  },
+  {
+    "side": "L",
+    "step": 2,
+    "by": "region",
+    "group": "toes2_5",
+    "pp_kpa": 199.6053,
+    "pti_kpas": 31.041042000000004,
+    "pti_fa_kpas": 27.9369375,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 3,
+    "by": "region",
+    "group": "heel",
+    "pp_kpa": 350.0,
+    "pti_kpas": 65.690437,
+    "pti_fa_kpas": 62.8751305,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 3,
+    "by": "region",
+    "group": "midfoot",
+    "pp_kpa": 150.0,
+    "pti_kpas": 28.621704,
+    "pti_fa_kpas": 25.759533,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 3,
+    "by": "region",
+    "group": "met1",
+    "pp_kpa": 390.0,
+    "pti_kpas": 74.41643,
+    "pti_fa_kpas": 74.41643,
+    "area_cm2": 1.0
+  },
+  {
+    "side": "L",
+    "step": 3,
+    "by": "region",
+    "group": "met2_3",
+    "pp_kpa": 250.0,
+    "pti_kpas": 47.702842000000004,
+    "pti_fa_kpas": 45.79472600000001,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 3,
+    "by": "region",
+    "group": "met4_5",
+    "pp_kpa": 200.0,
+    "pti_kpas": 38.162274000000004,
+    "pti_fa_kpas": 36.254160999999996,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 3,
+    "by": "region",
+    "group": "hallux",
+    "pp_kpa": 299.408,
+    "pti_kpas": 46.561568,
+    "pti_fa_kpas": 46.561567999999994,
+    "area_cm2": 1.0
+  },
+  {
+    "side": "L",
+    "step": 3,
+    "by": "region",
+    "group": "toes2_5",
+    "pp_kpa": 199.6053,
+    "pti_kpas": 31.041042000000004,
+    "pti_fa_kpas": 27.9369375,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 4,
+    "by": "region",
+    "group": "heel",
+    "pp_kpa": 350.0,
+    "pti_kpas": 65.690437,
+    "pti_fa_kpas": 62.8751305,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 4,
+    "by": "region",
+    "group": "midfoot",
+    "pp_kpa": 150.0,
+    "pti_kpas": 28.621704,
+    "pti_fa_kpas": 25.759533,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 4,
+    "by": "region",
+    "group": "met1",
+    "pp_kpa": 390.0,
+    "pti_kpas": 74.41643,
+    "pti_fa_kpas": 74.41643,
+    "area_cm2": 1.0
+  },
+  {
+    "side": "L",
+    "step": 4,
+    "by": "region",
+    "group": "met2_3",
+    "pp_kpa": 250.0,
+    "pti_kpas": 47.702842000000004,
+    "pti_fa_kpas": 45.79472600000001,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 4,
+    "by": "region",
+    "group": "met4_5",
+    "pp_kpa": 200.0,
+    "pti_kpas": 38.162274000000004,
+    "pti_fa_kpas": 36.254160999999996,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "L",
+    "step": 4,
+    "by": "region",
+    "group": "hallux",
+    "pp_kpa": 299.408,
+    "pti_kpas": 46.561568,
+    "pti_fa_kpas": 46.561567999999994,
+    "area_cm2": 1.0
+  },
+  {
+    "side": "L",
+    "step": 4,
+    "by": "region",
+    "group": "toes2_5",
+    "pp_kpa": 199.6053,
+    "pti_kpas": 31.041042000000004,
+    "pti_fa_kpas": 27.9369375,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 1,
+    "by": "region",
+    "group": "heel",
+    "pp_kpa": 350.0,
+    "pti_kpas": 65.690437,
+    "pti_fa_kpas": 62.8751305,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 1,
+    "by": "region",
+    "group": "midfoot",
+    "pp_kpa": 150.0,
+    "pti_kpas": 28.621704,
+    "pti_fa_kpas": 25.759533,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 1,
+    "by": "region",
+    "group": "met1",
+    "pp_kpa": 400.0,
+    "pti_kpas": 76.32454800000001,
+    "pti_fa_kpas": 76.324548,
+    "area_cm2": 1.0
+  },
+  {
+    "side": "R",
+    "step": 1,
+    "by": "region",
+    "group": "met2_3",
+    "pp_kpa": 250.0,
+    "pti_kpas": 47.702842000000004,
+    "pti_fa_kpas": 45.79472600000001,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 1,
+    "by": "region",
+    "group": "met4_5",
+    "pp_kpa": 200.0,
+    "pti_kpas": 38.162274000000004,
+    "pti_fa_kpas": 36.254160999999996,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 1,
+    "by": "region",
+    "group": "hallux",
+    "pp_kpa": 299.408,
+    "pti_kpas": 46.561568,
+    "pti_fa_kpas": 46.561567999999994,
+    "area_cm2": 1.0
+  },
+  {
+    "side": "R",
+    "step": 1,
+    "by": "region",
+    "group": "toes2_5",
+    "pp_kpa": 199.6053,
+    "pti_kpas": 31.041042000000004,
+    "pti_fa_kpas": 27.9369375,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 2,
+    "by": "region",
+    "group": "heel",
+    "pp_kpa": 350.0,
+    "pti_kpas": 65.690437,
+    "pti_fa_kpas": 62.8751305,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 2,
+    "by": "region",
+    "group": "midfoot",
+    "pp_kpa": 150.0,
+    "pti_kpas": 28.621704,
+    "pti_fa_kpas": 25.759533,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 2,
+    "by": "region",
+    "group": "met1",
+    "pp_kpa": 400.0,
+    "pti_kpas": 76.32454800000001,
+    "pti_fa_kpas": 76.324548,
+    "area_cm2": 1.0
+  },
+  {
+    "side": "R",
+    "step": 2,
+    "by": "region",
+    "group": "met2_3",
+    "pp_kpa": 250.0,
+    "pti_kpas": 47.702842000000004,
+    "pti_fa_kpas": 45.79472600000001,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 2,
+    "by": "region",
+    "group": "met4_5",
+    "pp_kpa": 200.0,
+    "pti_kpas": 38.162274000000004,
+    "pti_fa_kpas": 36.254160999999996,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 2,
+    "by": "region",
+    "group": "hallux",
+    "pp_kpa": 299.408,
+    "pti_kpas": 46.561568,
+    "pti_fa_kpas": 46.561567999999994,
+    "area_cm2": 1.0
+  },
+  {
+    "side": "R",
+    "step": 2,
+    "by": "region",
+    "group": "toes2_5",
+    "pp_kpa": 199.6053,
+    "pti_kpas": 31.041042000000004,
+    "pti_fa_kpas": 27.9369375,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 3,
+    "by": "region",
+    "group": "heel",
+    "pp_kpa": 350.0,
+    "pti_kpas": 65.690437,
+    "pti_fa_kpas": 62.8751305,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 3,
+    "by": "region",
+    "group": "midfoot",
+    "pp_kpa": 150.0,
+    "pti_kpas": 28.621704,
+    "pti_fa_kpas": 25.759533,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 3,
+    "by": "region",
+    "group": "met1",
+    "pp_kpa": 400.0,
+    "pti_kpas": 76.32454800000001,
+    "pti_fa_kpas": 76.324548,
+    "area_cm2": 1.0
+  },
+  {
+    "side": "R",
+    "step": 3,
+    "by": "region",
+    "group": "met2_3",
+    "pp_kpa": 250.0,
+    "pti_kpas": 47.702842000000004,
+    "pti_fa_kpas": 45.79472600000001,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 3,
+    "by": "region",
+    "group": "met4_5",
+    "pp_kpa": 200.0,
+    "pti_kpas": 38.162274000000004,
+    "pti_fa_kpas": 36.254160999999996,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 3,
+    "by": "region",
+    "group": "hallux",
+    "pp_kpa": 299.408,
+    "pti_kpas": 46.561568,
+    "pti_fa_kpas": 46.561567999999994,
+    "area_cm2": 1.0
+  },
+  {
+    "side": "R",
+    "step": 3,
+    "by": "region",
+    "group": "toes2_5",
+    "pp_kpa": 199.6053,
+    "pti_kpas": 31.041042000000004,
+    "pti_fa_kpas": 27.9369375,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 4,
+    "by": "region",
+    "group": "heel",
+    "pp_kpa": 350.0,
+    "pti_kpas": 65.690437,
+    "pti_fa_kpas": 62.8751305,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 4,
+    "by": "region",
+    "group": "midfoot",
+    "pp_kpa": 150.0,
+    "pti_kpas": 28.621704,
+    "pti_fa_kpas": 25.759533,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 4,
+    "by": "region",
+    "group": "met1",
+    "pp_kpa": 400.0,
+    "pti_kpas": 76.32454800000001,
+    "pti_fa_kpas": 76.324548,
+    "area_cm2": 1.0
+  },
+  {
+    "side": "R",
+    "step": 4,
+    "by": "region",
+    "group": "met2_3",
+    "pp_kpa": 250.0,
+    "pti_kpas": 47.702842000000004,
+    "pti_fa_kpas": 45.79472600000001,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 4,
+    "by": "region",
+    "group": "met4_5",
+    "pp_kpa": 200.0,
+    "pti_kpas": 38.162274000000004,
+    "pti_fa_kpas": 36.254160999999996,
+    "area_cm2": 2.0
+  },
+  {
+    "side": "R",
+    "step": 4,
+    "by": "region",
+    "group": "hallux",
+    "pp_kpa": 299.408,
+    "pti_kpas": 46.561568,
+    "pti_fa_kpas": 46.561567999999994,
+    "area_cm2": 1.0
+  },
+  {
+    "side": "R",
+    "step": 4,
+    "by": "region",
+    "group": "toes2_5",
+    "pp_kpa": 199.6053,
+    "pti_kpas": 31.041042000000004,
+    "pti_fa_kpas": 27.9369375,
+    "area_cm2": 2.0
+  }
+]

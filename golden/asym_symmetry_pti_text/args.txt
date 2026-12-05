@@ -1,0 +1,1 @@
+symmetry --frames golden/inputs/walk_asym.csv --layout golden/inputs/layout.csv --metric pti --rate 100 --force-threshold 20

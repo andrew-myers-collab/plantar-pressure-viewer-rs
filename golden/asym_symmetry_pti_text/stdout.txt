@@ -1,0 +1,37 @@
+SI per step pair, metric pti (positive = right larger)
+heel      pair 1  L 65.7 kPa*s  R 65.7 kPa*s  SI +0.0%
+heel      pair 2  L 65.7 kPa*s  R 65.7 kPa*s  SI +0.0%
+heel      pair 3  L 65.7 kPa*s  R 65.7 kPa*s  SI +0.0%
+heel      pair 4  L 65.7 kPa*s  R 65.7 kPa*s  SI +0.0%
+midfoot   pair 1  L 28.6 kPa*s  R 28.6 kPa*s  SI +0.0%
+midfoot   pair 2  L 28.6 kPa*s  R 28.6 kPa*s  SI +0.0%
+midfoot   pair 3  L 28.6 kPa*s  R 28.6 kPa*s  SI +0.0%
+midfoot   pair 4  L 28.6 kPa*s  R 28.6 kPa*s  SI +0.0%
+met1      pair 1  L 99.2 kPa*s  R 76.3 kPa*s  SI -26.1%
+met1      pair 2  L 99.2 kPa*s  R 76.3 kPa*s  SI -26.1%
+met1      pair 3  L 99.2 kPa*s  R 76.3 kPa*s  SI -26.1%
+met1      pair 4  L 99.2 kPa*s  R 76.3 kPa*s  SI -26.1%
+met2_3    pair 1  L 47.7 kPa*s  R 47.7 kPa*s  SI +0.0%
+met2_3    pair 2  L 47.7 kPa*s  R 47.7 kPa*s  SI +0.0%
+met2_3    pair 3  L 47.7 kPa*s  R 47.7 kPa*s  SI +0.0%
+met2_3    pair 4  L 47.7 kPa*s  R 47.7 kPa*s  SI +0.0%
+met4_5    pair 1  L 38.2 kPa*s  R 38.2 kPa*s  SI +0.0%
+met4_5    pair 2  L 38.2 kPa*s  R 38.2 kPa*s  SI +0.0%
+met4_5    pair 3  L 38.2 kPa*s  R 38.2 kPa*s  SI +0.0%
+met4_5    pair 4  L 38.2 kPa*s  R 38.2 kPa*s  SI +0.0%
+hallux    pair 1  L 46.6 kPa*s  R 46.6 kPa*s  SI +0.0%
+hallux    pair 2  L 46.6 kPa*s  R 46.6 kPa*s  SI +0.0%
+hallux    pair 3  L 46.6 kPa*s  R 46.6 kPa*s  SI +0.0%
+hallux    pair 4  L 46.6 kPa*s  R 46.6 kPa*s  SI +0.0%
+toes2_5   pair 1  L 31.0 kPa*s  R 31.0 kPa*s  SI +0.0%
+toes2_5   pair 2  L 31.0 kPa*s  R 31.0 kPa*s  SI +0.0%
+toes2_5   pair 3  L 31.0 kPa*s  R 31.0 kPa*s  SI +0.0%
+toes2_5   pair 4  L 31.0 kPa*s  R 31.0 kPa*s  SI +0.0%
+Mean SI, metric pti
+heel  mean SI +0.0%
+midfoot  mean SI +0.0%
+met1  mean SI -26.1%  ASY001
+met2_3  mean SI +0.0%
+met4_5  mean SI +0.0%
+hallux  mean SI +0.0%
+toes2_5  mean SI +0.0%

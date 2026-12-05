@@ -1,0 +1,30 @@
+SI per step pair, metric pp (positive = right larger)
+heel      pair 1  L 350.0 kPa  R 350.0 kPa  SI +0.0%
+heel      pair 2  L 350.0 kPa  R 350.0 kPa  SI +0.0%
+heel      pair 3  L 350.0 kPa  R 350.0 kPa  SI +0.0%
+midfoot   pair 1  L 150.0 kPa  R 150.0 kPa  SI +0.0%
+midfoot   pair 2  L 150.0 kPa  R 150.0 kPa  SI +0.0%
+midfoot   pair 3  L 150.0 kPa  R 150.0 kPa  SI +0.0%
+met1      pair 1  L 390.0 kPa  R 400.0 kPa  SI +2.5%
+met1      pair 2  L 390.0 kPa  R 400.0 kPa  SI +2.5%
+met1      pair 3  L 390.0 kPa  R 400.0 kPa  SI +2.5%
+met2_3    pair 1  L 250.0 kPa  R 250.0 kPa  SI +0.0%
+met2_3    pair 2  L 250.0 kPa  R 250.0 kPa  SI +0.0%
+met2_3    pair 3  L 250.0 kPa  R 250.0 kPa  SI +0.0%
+met4_5    pair 1  L 200.0 kPa  R 200.0 kPa  SI +0.0%
+met4_5    pair 2  L 200.0 kPa  R 200.0 kPa  SI +0.0%
+met4_5    pair 3  L 200.0 kPa  R 200.0 kPa  SI +0.0%
+hallux    pair 1  L 299.4 kPa  R 299.4 kPa  SI +0.0%
+hallux    pair 2  L 299.4 kPa  R 299.4 kPa  SI +0.0%
+hallux    pair 3  L 299.4 kPa  R 299.4 kPa  SI +0.0%
+toes2_5   pair 1  L 199.6 kPa  R 199.6 kPa  SI +0.0%
+toes2_5   pair 2  L 199.6 kPa  R 199.6 kPa  SI +0.0%
+toes2_5   pair 3  L 199.6 kPa  R 199.6 kPa  SI +0.0%
+Mean SI, metric pp
+heel  mean SI +0.0%
+midfoot  mean SI +0.0%
+met1  mean SI +2.5%
+met2_3  mean SI +0.0%
+met4_5  mean SI +0.0%
+hallux  mean SI +0.0%
+toes2_5  mean SI +0.0%
