@@ -1,5 +1,7 @@
 # plantar-pressure-viewer-rs
 
+[![ci](https://github.com/andrew-myers-collab/plantar-pressure-viewer-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/plantar-pressure-viewer-rs/actions/workflows/ci.yml)
+
 > **Not a medical device.** This is a signal-processing demonstration. It gives no diagnosis, no risk score, and no clinical thresholds. It makes no health claims (see the FDA general wellness guidance in the references).
 
 A Rust port of the Python tool `plantar-pressure-viewer`. In-shoe pressure insoles write long frame logs that are hard to read without vendor software, and the common step metrics (peak pressure, pressure-time integral) are computed in different ways by different tools. This tool reads a synthetic frame log and a sensor layout, finds each step, and computes peak pressure, two stated pressure-time integrals, contact area, and a left/right symmetry index per step and foot region. It keeps the rules, rule IDs, rounding, and exit codes of the original, so that a reader can compare the two implementations. Rust standard library only, no crates.
